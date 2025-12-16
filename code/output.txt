@@ -1,0 +1,31 @@
+python3 svm.py
+
+this file contains how the output will display once we start the compile and run
+
+I took the some part of the output 
+
+File loaded successfully!
+
+Using numeric features (after removing leakage):
+['MinTemp', 'MaxTemp', 'Evaporation', 'Sunshine', 'WindGustSpeed', 'WindSpeed9am', 'WindSpeed3pm', 'Humidity9am', 'Humidity3pm', 'Pressure9am', 'Pressure3pm', 'Cloud9am', 'Cloud3pm', 'Temp9am', 'Temp3pm'] 
+
+Starting feature combination experiments...
+
+Testing ALL 2-feature combinations using LINEAR kernel
+[1] Using features: ('MinTemp', 'MaxTemp')
+    Accuracy  :  60.39%
+    Precision : 0.240
+    Recall    : 0.600
+    F1 Score  : 0.343
+    Confusion Matrix:
+[[ 523 1654]
+ [ 348 2529]]
+
+[2] Using features: ('MinTemp', 'Evaporation')
+    Accuracy  :  59.44%
+    Precision : 0.235
+    Recall    : 0.598
+    F1 Score  : 0.337
+    Confusion Matrix:
+[[ 521 1700]
+ [ 350 2483]]
