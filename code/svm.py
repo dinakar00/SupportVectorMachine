@@ -1,12 +1,3 @@
-'''
-Course : CMSC 599 Independent Study
-Project: Implementation of Support Vector Machine Algorithm
-Programmer: Dinakar Kolli, Brady Carbaugh
-Professor: Dr. Jee
-File Created: Nov 9, 2025
-File Updated: Dec 9, 2025
-'''
-
 import pandas as pd                                                         # To load and work with CSV data
 import numpy as np                                                          # For mathematical operations and arrays
 from itertools import combinations                                          # To generate all feature combinations
